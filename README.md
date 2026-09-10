@@ -1,9 +1,14 @@
 # Bulky Button
 
-- Rebranding ID: 62f798c63a4e4cfd3de02b10
-- User ID: 6286227767aa32b8489c1236
-- App name: Bulky Button
-- Product name: Button Sender
+Bulky Button by Parswanath Group.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/436f089e-5355-4bff-8c6c-79f8d3e4bb71.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/436f089e-5355-4bff-8c6c-79f8d3e4bb71.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/bulky-button/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Bulky Button** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/bulky-button/releases/latest) and reinstall.
